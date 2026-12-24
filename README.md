@@ -1,6 +1,6 @@
  # Meta Muse — Free 1B Tokens Guide
 
-> **Updated: Dec 23, 2026 — Verified Working**
+> **Updated: Dec 24, 2026 — Verified Working**
 
 Get **1 billion free Muse tokens** with invite code **`QWANQ6`**.
 
