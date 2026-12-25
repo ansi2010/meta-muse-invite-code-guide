@@ -1,6 +1,6 @@
  # Meta Muse — Free 1B Tokens Guide
 
-> **Updated: Dec 24, 2026 — Verified Working**
+> **Updated: Dec 25, 2026 — Verified Working**
 
 Get **1 billion free Muse tokens** with invite code **`QWANQ6`**.
 
@@ -45,5 +45,5 @@ QWANQ6
 ## Status
 
 - Invite code: `QWANQ6`
-- Updated: Dec 22, 2026 — Verified Working
+- Updated: Dec 25, 2026 — Verified Working
 - This README is updated daily to keep the invite code and guide link current.
